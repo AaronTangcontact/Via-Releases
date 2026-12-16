@@ -17,9 +17,9 @@
 
 薇娅是一款融合桌面陪伴、AI 对话与个人事务助手的 Windows 应用。她会在桌面上散步、飞行、攀爬，偶尔休息、看书或喝杯咖啡，也会在互动中展现不同的动作与情绪。
 
-这个项目源于我对一位个性化桌面伙伴的想象。随着不断的探索与开发，薇娅逐渐拥有了自己的角色形象、交互方式与智慧能力。你可以和她分享日常、整理思绪，也可以让她协助处理学习与工作中的任务。
+基础陪伴和本地工具可独立使用。根据需要配置在线 AI、翻译、语音与工作协作等能力，让薇娅配合不同的日常、学习和工作场景。
 
-![初代薇娅的阅读、工作、咖啡与睡眠姿态](media/via-v100-companionship.jpg)
+![薇娅的阅读、工作、咖啡与睡眠姿态](media/via-v100-companionship.jpg)
 
 ![招手、散步、飞行动画图集演示](media/via-v100-motion.gif)
 
@@ -41,16 +41,14 @@
 
 适用于 Windows 10 / 11（x64）。基础桌面功能安装后即可体验。AI 对话、工程协作与部分高级功能需要配置相应服务或本地环境。
 
-[使用指南](https://github.com/AaronTangcontact/Via-Releases/releases/download/v1.0.0/User-Guide.txt) · [所有正式版本](https://github.com/AaronTangcontact/Via-Releases/releases)
+[使用指南](User-Guide.txt) · [所有正式版本](https://github.com/AaronTangcontact/Via-Releases/releases)
 
-## 关于未来
+## 项目与维护
 
-薇娅是一个出于个人兴趣而诞生的长期开发项目。未来将继续探索更加自然的动画、全新的角色模型、更丰富的互动体验，以及其他操作系统上的实现。
-
-愿她为你的桌面增添一点趣味，也在繁忙的日子里成为一个顺手的伙伴。
+本项目免费分享，供非商业使用。功能与兼容性以实际发行说明为准，历史版本、更新及维护信息统一保留在发行页。
 
 ---
 
 ### 特别鸣谢
 
-角色设计灵感来自 ZipZipPipe，感谢原作者。本项目免费分享，仅供非商业使用。完整署名与第三方许可见 [Third-Party-Notices.txt](https://github.com/AaronTangcontact/Via-Releases/releases/download/v1.0.0/Third-Party-Notices.txt)。当前安装器尚无 Windows Authenticode 签名，可能显示未知发布者提示；正式发行资源提供独立 RSA 签名。
+角色设计灵感来自 ZipZipPipe，感谢原作者。本项目免费分享，仅供非商业使用。完整署名与第三方许可见 [Third-Party-Notices.txt](https://github.com/AaronTangcontact/Via-Releases/releases/latest/download/Third-Party-Notices.txt)。当前安装器尚无 Windows Authenticode 签名，可能显示未知发布者提示；正式发行资源提供独立 RSA 签名。
